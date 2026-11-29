@@ -5,7 +5,7 @@ import tailwindcss from '@tailwindcss/vite'
 
 // https://vite.dev/config/
 export default defineConfig(({ command }) => ({
-  base: command === 'build' ? '/woongbeee/' : '/',
+  base: command === 'build' ? '/dist/' : '/',
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
