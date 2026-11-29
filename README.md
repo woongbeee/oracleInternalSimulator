@@ -81,19 +81,17 @@ Oracle database concepts, including:
 -   Optimization mechanisms.
 -   Related database concepts.
 
-This creates a learning flow from interactive exploration to more
-detailed technical study.
-  -----------------------------------------------------------------------
+  -------------------------------------------------------------------
 
 ### 3. Oracle Documentation-Based Simulation
 
 The parser design, simulation logic, and educational content are based
 on the official Oracle Database documentation (2026 version).
 
-The project aims to translate documented Oracle concepts into an
-understandable, interactive model. The simulation is an educational
-representation, not a reproduction of Oracle Database's proprietary
-implementation.
+The project aims to translate documented Oracle concepts into an understandable, interactive model.
+The simulation is an educational representation, not a reproduction of Oracle Database's proprietary
+implementation
+
   -----------------------------------------------------------------------
 
 ### 4. Multilingual Support
